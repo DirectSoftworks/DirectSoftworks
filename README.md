@@ -33,12 +33,31 @@ Deployment, team onboarding, and continued support after release.
 
 ---
 
-## 🧩 Stack
-Backend PHP · C# · .NET
-Frontend HTML · CSS · JavaScript
-Desktop WPF · WinForms
-Database MySQL · SQL Server
-Integrations REST APIs · ANAF · Stripe · BNR
+## 🧩 Technology Stack
+
+### Backend
+.NET 10 · ASP.NET Core · C# · PHP (Laravel)
+
+### Frontend
+React · Next.js · TypeScript · Tailwind CSS
+
+### Desktop Applications
+WPF · WinUI 3 · .NET Desktop
+
+### Databases
+SQL Server · PostgreSQL · MySQL · Redis
+
+### Cloud & Infrastructure
+Microsoft Azure · Docker · Linux · CI/CD Pipelines
+
+### APIs & Integrations
+REST APIs · Stripe · ANAF · BNR · ERP & CRM Integrations
+
+### Architecture
+Multi-Tenant SaaS · Role-Based Access Control (RBAC) · Audit Logging · Background Processing · Real-Time Systems
+
+### Security
+HTTPS Everywhere · Secure Authentication · Encrypted Data Storage · Principle of Least Privilege · DRM
 
 ---
 
