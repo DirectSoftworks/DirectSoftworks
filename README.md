@@ -79,7 +79,7 @@ We are a Romania-based software studio delivering full-stack solutions under one
 > **Operations still running on spreadsheets?**  
 > Send what’s broken today — you’ll get one clear next step, not a sales funnel.
 
-👉 **Book a discovery call:** https://directsoftworks.ro/#contact  
+👉 **Book a discovery call:** https://directsoftworks.ro/contact
 
 ---
 
